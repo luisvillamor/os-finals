@@ -100,6 +100,11 @@ function computeTimes(at, bt) {
   }
 }
 
+
+
+
+//DISK SCHEDULING HELPER FUNCTIONS
+
 // bubble sort for the disk requests
 function sortNumbers(numbers) {
   // copy so the original list isn't changed
