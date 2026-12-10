@@ -45,7 +45,7 @@ function resetCpuData(n) {
   }
 }
 
-// Process indexes sorted by arrival (bubble sort), same arrival keeps the lower
+// Process indexes sorted by arrival, same arrival keeps the lower
 // number first. The algorithms only switch on a strictly smaller time, so ties
 // go to whoever is first in this order.
 function sortByArrival(at) {
